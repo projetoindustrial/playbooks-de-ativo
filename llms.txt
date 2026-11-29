@@ -45,3 +45,13 @@ Atualizado em 22/11/2026. Cada fonte traz licença e situação de uso (livre, l
 ## Projeto Industrial
 - [Portal](https://projetoindustrial.github.io/): início do ecossistema
 - [Sitemap](https://projetoindustrial.github.io/playbooks-de-ativo/sitemap.xml)
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Manutenção preditiva](https://projetoindustrial.github.io/manutencao/): fontes de dados de manutenção e confiabilidade
+- [Simulador de rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/): bancada didática com dados sintéticos
+- [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/): apresentação da simulação de plantas como grafo de equipamentos
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
