@@ -40,7 +40,7 @@ Os playbooks foram numerados de 01 a 31 em 28/11/2026. As âncoras antigas (com 
 - [Playbooks de Ativo](https://projetoindustrial.github.io/playbooks-de-ativo/): página principal (todos os playbooks)
 
 ## Aviso
-Atualizado em 22/11/2026. Cada fonte traz licença e situação de uso (livre, licença a confirmar, restrito ou bloqueado). As descrições vêm da lista de fontes do projeto; os arquivos originais não foram abertos para conferência. Confirme licença e dado na fonte antes de usar.
+Atualizado em 22/11/2026. Cada fonte traz licença e situação de uso (livre, licença a confirmar, restrito ou bloqueado). As descrições vêm da lista de fontes do projeto; abra o arquivo original antes de usar em trabalho formal. Confirme licença e dado na fonte antes de usar.
 
 ## Projeto Industrial
 - [Portal](https://projetoindustrial.github.io/): início do ecossistema
